@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio pribadi Nazkiya Arbika Syifa Rajabi, Front-End Developer dan UI Designer."
+    />
+    <title>Portofolio | Nazkiya Arbika Syifa Rajabi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#FFF9F2",
+                500: "#F10222",
+                600: "#CB0A23",
+                700: "#892325",
+              },
+              accent: { 400: "#FFCAD0", 500: "#F5A5B0" },
+              pop: "#FFCAD0",
+              ink: { 800: "#5E151C", 900: "#250202" },
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              heading: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-gray-800 antialiased">
+    <!-- Navigasi utama -->
+    <header class="sticky top-0 z-50 border-b border-brand-50 bg-white/90 shadow-sm backdrop-blur-md">
+      <nav
+        class="container mx-auto flex items-center justify-between px-4 py-4 sm:px-6"
+        aria-label="Navigasi utama"
+      >
+        <a
+          href="#home"
+          class="font-heading text-xl font-bold text-ink-900 transition hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2"
+        >
+          MY <span class="text-brand-500">PORTOFOLIO</span>
+        </a>
+        <button
+          id="menu-toggle"
+          type="button"
+          class="rounded-lg p-2 text-ink-900 transition hover:bg-brand-50 focus:outline-none focus:ring-2 focus:ring-brand-500 md:hidden"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="menu-navigasi"
+        >
+          <svg
+            class="h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+        <ul
+          id="menu-navigasi"
+          class="absolute left-0 right-0 top-full hidden flex-col gap-2 border-t border-gray-100 bg-white px-4 py-4 shadow-md md:static md:flex md:flex-row md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+        >
+          <li>
+            <a class="block py-2 transition hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500 md:py-1" href="#home">Home</a>
+          </li>
+          <li>
+            <a class="block py-2 transition hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500 md:py-1" href="#tentang">Tentang</a>
+          </li>
+          <li>
+            <a class="block py-2 transition hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500 md:py-1" href="#proyek">Proyek</a>
+          </li>
+          <li>
+            <a class="block py-2 transition hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500 md:py-1" href="#kontak">Kontak</a>
+          </li>
+        </ul>
+        <a
+          href="#kontak"
+          class="hidden rounded-full bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-brand-700/20 transition hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 md:inline-flex"
+        >
+          Let's Connect
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Bagian hero -->
+      <section
+        id="home"
+        class="relative isolate flex min-h-screen items-center overflow-hidden bg-gradient-to-br from-ink-900 via-brand-700 to-ink-800 px-4 py-20 text-white"
+      >
+        <div
+          class="pointer-events-none absolute -left-20 top-20 z-0 h-72 w-72 rounded-full bg-brand-500 opacity-25 blur-3xl"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="pointer-events-none absolute -right-16 bottom-10 z-0 h-80 w-80 rounded-full bg-pop opacity-30 blur-3xl"
+          aria-hidden="true"
+        ></div>
+        <div class="container relative z-10 mx-auto flex max-w-6xl flex-col items-center gap-10 text-center md:flex-row md:gap-16 md:text-left">
+          <div
+            class="shrink-0 rounded-full bg-gradient-to-br from-accent-400 via-pop to-brand-500 p-1.5 shadow-2xl shadow-brand-900/30 transition duration-500 hover:scale-[1.03]"
+          >
+            <img
+              src="foto-aya.jpeg"
+              alt="Foto profil Nazkiya Arbika Syifa Rajabi"
+              class="h-64 w-64 rounded-full border-4 border-ink-900 object-cover object-[center_40%] md:h-80 md:w-80"
+            >
+          </div>
+          <div class="flex-1">
+            <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-accent-400/30 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent-400 backdrop-blur-sm">
+              <span class="h-2 w-2 animate-pulse rounded-full bg-accent-400" aria-hidden="true"></span>
+              Halo, saya
+            </p>
+            <h1 class="font-heading text-4xl font-bold leading-tight sm:text-5xl md:text-7xl">
+              Nazkiya Arbika <span class="bg-gradient-to-r from-accent-400 to-pop bg-clip-text text-transparent">Syifa Rajabi</span>
+            </h1>
+            <p class="mt-5 flex items-center justify-center gap-3 text-lg text-gray-200 md:justify-start md:text-xl">
+              <span class="h-px w-8 bg-accent-400" aria-hidden="true"></span>
+              Information Systems Student | Web &amp; UI Enthusiast
+            </p>
+            <p class="mt-5 max-w-2xl text-sm leading-7 text-gray-200 md:text-base">
+              I design and build clean, user-friendly, and responsive digital experiences while bridging technology with real user needs.
+            </p>
+            <div class="mt-8 flex w-full flex-col justify-center gap-4 sm:w-auto sm:flex-row md:justify-start">
+              <a
+                href="#proyek"
+                class="rounded-lg bg-accent-400 px-6 py-3 font-semibold text-ink-900 shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-accent-500 hover:shadow-xl active:scale-95 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-700"
+              >
+                Lihat Proyek
+              </a>
+              <a
+                href="#kontak"
+                class="rounded-lg border border-white/70 bg-white/5 px-6 py-3 font-semibold text-white backdrop-blur-sm transition hover:-translate-y-0.5 hover:bg-white hover:text-ink-900 active:scale-95 focus:outline-none focus:ring-2 focus:ring-accent-400 focus:ring-offset-2 focus:ring-offset-brand-700"
+              >
+                Reach Out Me!
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bagian tentang dan keahlian -->
+      <section id="tentang" class="bg-gradient-to-br from-brand-50 via-white to-pop/40 px-4 py-20 sm:px-6">
+        <div class="container mx-auto max-w-6xl">
+          <div class="mb-12 text-left">
+            <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-brand-500/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-brand-700">
+              <span class="h-1.5 w-1.5 rounded-full bg-brand-500" aria-hidden="true"></span>
+              Get To Know Me
+            </p>
+            <h2 class="font-heading text-4xl font-bold tracking-tight text-ink-900 md:text-5xl">
+              About Me
+            </h2>
+            <div class="mr-auto mt-5 h-1.5 w-24 rounded-full bg-gradient-to-r from-brand-500 via-pop to-accent-400"></div>
+          </div>
+          <div class="space-y-10">
+            <div class="max-w-4xl space-y-5 text-justify text-base leading-8 text-gray-700">
+              <p>
+                I am a 3rd-semester Information Systems student at Universitas Ahmad Dahlan (UAD)
+                with a growing interest in how technology and business processes work together.
+              </p>
+              <p>
+                Through my studies, I am learning to analyze user needs, design structured systems,
+                and build functional web solutions from scratch.
+              </p>
+              <p>
+                Driven by curiosity, I am continuously improving my technical skills and excited to
+                contribute to future collaborative projects.
+              </p>
+            </div>
+            <div class="overflow-hidden rounded-3xl bg-white shadow-2xl shadow-brand-700/10 ring-1 ring-brand-700/10">
+              <div class="flex items-center justify-between bg-gradient-to-r from-ink-900 via-brand-700 to-brand-500 px-6 py-5 text-white">
+                <div>
+                  <p class="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-accent-400">Tools &amp; Technologies</p>
+                  <h3 class="font-heading text-2xl font-bold">Skills</h3>
+                </div>
+                <span class="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold tracking-wider text-white">05 SKILLS</span>
+              </div>
+              <div class="grid grid-cols-1 gap-3 p-5 sm:grid-cols-2 lg:grid-cols-6 md:p-6">
+                <div class="group flex min-h-14 items-center gap-3 rounded-2xl border border-brand-700/10 bg-brand-50/70 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-brand-500/30 hover:bg-white hover:shadow-md hover:shadow-brand-700/10 lg:col-span-2">
+                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-500 transition group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="text-sm font-semibold text-ink-900 transition group-hover:text-brand-600">HTML</span>
+                </div>
+                <div class="group flex min-h-14 items-center gap-3 rounded-2xl border border-brand-700/10 bg-brand-50/70 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-brand-500/30 hover:bg-white hover:shadow-md hover:shadow-brand-700/10 lg:col-span-2">
+                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-pop transition group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="text-sm font-semibold text-ink-900 transition group-hover:text-brand-600">CSS</span>
+                </div>
+                <div class="group flex min-h-14 items-center gap-3 rounded-2xl border border-brand-700/10 bg-brand-50/70 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-brand-500/30 hover:bg-white hover:shadow-md hover:shadow-brand-700/10 lg:col-span-2">
+                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-accent-500 transition group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="text-sm font-semibold text-ink-900 transition group-hover:text-brand-600">JavaScript</span>
+                </div>
+                <div class="group flex min-h-14 items-center gap-3 rounded-2xl border border-brand-700/10 bg-brand-50/70 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-brand-500/30 hover:bg-white hover:shadow-md hover:shadow-brand-700/10 lg:col-span-2 lg:col-start-2">
+                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-brand-700 transition group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="text-sm font-semibold text-ink-900 transition group-hover:text-brand-600">Tailwind CSS</span>
+                </div>
+                <div class="group flex min-h-14 items-center gap-3 rounded-2xl border border-brand-700/10 bg-brand-50/70 px-4 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-brand-500/30 hover:bg-white hover:shadow-md hover:shadow-brand-700/10 sm:col-span-2 sm:mx-auto sm:w-1/2 lg:col-span-2 lg:col-start-4 lg:w-full">
+                  <span class="h-2.5 w-2.5 shrink-0 rounded-full bg-pop transition group-hover:scale-125" aria-hidden="true"></span>
+                  <span class="text-sm font-semibold text-ink-900 transition group-hover:text-brand-600">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bagian daftar proyek -->
+      <section id="proyek" class="bg-gradient-to-tr from-brand-50 via-pop/20 to-white px-4 py-20 sm:px-6">
+        <div class="container mx-auto max-w-6xl">
+          <div class="mb-12 text-center">
+            <p class="mb-3 text-sm font-semibold uppercase tracking-widest text-brand-600">
+              FEATURED WORKS
+            </p>
+            <h2 class="font-heading text-3xl font-bold text-ink-900 md:text-4xl">
+              My Projects
+            </h2>
+            <div class="mx-auto mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-brand-500 to-pop"></div>
+          </div>
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article class="group overflow-hidden rounded-2xl border border-brand-700/5 bg-white shadow-lg shadow-brand-700/5 transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+              <div class="flex h-44 items-center justify-center overflow-hidden bg-gradient-to-br from-brand-50 via-[#ffcad0] to-[#f5a5b0] p-3 transition duration-500 group-hover:scale-[1.02]" aria-hidden="true">
+                <div class="w-full max-w-xs rounded-xl border border-white/80 bg-white/95 p-3 shadow-lg shadow-brand-700/10">
+                  <div class="flex items-center justify-between border-b border-brand-50 pb-2">
+                    <span class="font-heading text-[9px] font-bold tracking-[0.12em] text-ink-900">ONLINE STORE</span>
+                    <span class="flex gap-1" aria-hidden="true"><i class="h-1 w-1 rounded-full bg-brand-500"></i><i class="h-1 w-1 rounded-full bg-pop"></i><i class="h-1 w-1 rounded-full bg-accent-400"></i></span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3 py-2">
+                    <div>
+                      <p class="text-[7px] font-semibold uppercase tracking-wider text-brand-600">Koleksi pilihan</p>
+                      <p class="mt-1 font-heading text-xs font-bold text-ink-900">Temukan gayamu</p>
+                      <span class="mt-1 inline-block rounded bg-brand-500 px-2 py-1 text-[6px] font-semibold text-white">JELAJAHI</span>
+                    </div>
+                    <div class="h-12 w-16 rounded-lg bg-gradient-to-br from-[#ffcad0] via-pop to-brand-500"></div>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2">
+                    <div class="h-7 rounded-md bg-gradient-to-br from-brand-50 to-[#ffcad0]"></div>
+                    <div class="h-7 rounded-md bg-gradient-to-br from-[#f3e6bd] to-accent-400"></div>
+                    <div class="h-7 rounded-md bg-gradient-to-br from-pop to-brand-700/70"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-heading text-xl font-semibold transition group-hover:text-brand-600">Landing Page Online Store</h3>
+                <p class="mt-2 leading-6 text-gray-600">Tampilan halaman depan toko daring yang responsif dengan katalog produk rapi, navigasi jelas, dan tata letak menarik.</p>
+                <button type="button" data-project-detail class="mt-5 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white transition hover:bg-brand-700 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2" aria-haspopup="dialog">Lihat Detail</button>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-2xl border border-brand-700/5 bg-white shadow-lg shadow-brand-700/5 transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+              <div class="flex h-44 items-center justify-center overflow-hidden bg-gradient-to-br from-brand-50 via-[#ffcad0] to-[#f7edf5] p-3 transition duration-500 group-hover:scale-[1.02]" aria-hidden="true">
+                <div class="w-48 rounded-2xl border border-white/80 bg-white/90 p-1.5 shadow-xl shadow-indigo-900/10">
+                  <p class="mb-1 text-[7px] font-extrabold tracking-[0.16em] text-[#d882f7]">KALKULATOR</p>
+                  <div class="mb-1 flex h-8 flex-col items-end justify-center overflow-hidden rounded-lg bg-[#eef2ff] px-2 text-right">
+                    <span class="text-[7px] text-[#4d83d0]">12 + 8 =</span>
+                    <span class="font-heading text-base font-bold leading-none text-[#5247e1]">20</span>
+                  </div>
+                  <div class="grid grid-cols-4 gap-0.5">
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-200 text-[7px] font-bold text-slate-600">AC</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-200 text-[7px] font-bold text-slate-600">DEL</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-indigo-100 text-[8px] font-bold text-indigo-700">÷</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-indigo-100 text-[8px] font-bold text-indigo-700">×</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">7</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">8</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">9</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-indigo-100 text-[8px] font-bold text-indigo-700">−</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">4</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">5</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">6</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-indigo-100 text-[8px] font-bold text-indigo-700">+</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">1</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">2</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">3</span>
+                    <span class="flex h-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-300 to-violet-300 text-[10px] font-bold text-white">=</span>
+                    <span class="col-span-2 flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">0</span>
+                    <span class="flex h-4 items-center justify-center rounded bg-slate-100 text-[8px] font-semibold text-slate-700">.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-heading text-xl font-semibold transition group-hover:text-brand-600">Web Calculator</h3>
+                <p class="mt-2 leading-6 text-gray-600">Aplikasi kalkulator berbasis web yang interaktif untuk melakukan operasi perhitungan dasar dengan antarmuka bersih dan mudah digunakan.</p>
+                <button type="button" data-project-detail class="mt-5 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white transition hover:bg-brand-700 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2" aria-haspopup="dialog">Lihat Detail</button>
+              </div>
+            </article>
+            <article class="group overflow-hidden rounded-2xl border border-brand-700/5 bg-white shadow-lg shadow-brand-700/5 transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+              <div class="flex h-44 items-center justify-center overflow-hidden bg-gradient-to-br from-[#fff9f2] via-[#ffcad0] to-brand-700/80 p-3 transition duration-500 group-hover:scale-[1.02]" aria-hidden="true">
+                <div class="w-full max-w-xs rounded-xl border border-white/80 bg-white/95 p-3 shadow-lg shadow-brand-700/10">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <p class="text-[7px] font-semibold uppercase tracking-[0.14em] text-brand-600">Menu digital</p>
+                      <p class="mt-1 font-heading text-xs font-bold text-ink-900">Menu hari ini</p>
+                    </div>
+                    <span class="flex h-7 w-7 items-center justify-center rounded-full bg-pop/50 text-xs text-brand-700" aria-hidden="true">M</span>
+                  </div>
+                  <div class="mt-2 flex gap-1.5 border-b border-brand-50 pb-2">
+                    <span class="rounded-full bg-brand-500 px-2 py-1 text-[6px] font-semibold text-white">Semua</span>
+                    <span class="rounded-full bg-brand-50 px-2 py-1 text-[6px] font-medium text-brand-700">Makanan</span>
+                    <span class="rounded-full bg-brand-50 px-2 py-1 text-[6px] font-medium text-brand-700">Minuman</span>
+                  </div>
+                  <div class="mt-2 flex items-center gap-2">
+                    <span class="h-8 w-10 shrink-0 rounded-md bg-gradient-to-br from-accent-400 to-[#d8973c]" aria-hidden="true"></span>
+                    <span class="h-8 w-10 shrink-0 rounded-md bg-gradient-to-br from-pop to-brand-500" aria-hidden="true"></span>
+                    <div class="min-w-0">
+                      <p class="truncate text-[7px] font-semibold text-ink-900">Pilihan menu</p>
+                      <p class="mt-0.5 text-[6px] text-gray-500">Lihat kategori dan menu</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="font-heading text-xl font-semibold transition group-hover:text-brand-600">Halaman Menu Digital</h3>
+                <p class="mt-2 leading-6 text-gray-600">Halaman daftar menu makanan dan minuman yang terstruktur rapi lengkap dengan kategori pilihan dan tampilan ramah pengguna.</p>
+                <button type="button" data-project-detail class="mt-5 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white transition hover:bg-brand-700 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2" aria-haspopup="dialog">Lihat Detail</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog
+      id="project-modal"
+      class="max-h-[90vh] w-[calc(100%-2rem)] max-w-xl overflow-y-auto rounded-3xl border-0 bg-white p-0 text-gray-700 shadow-2xl backdrop:bg-ink-900/70 backdrop:backdrop-blur-sm"
+      aria-labelledby="project-modal-title"
+      aria-describedby="project-modal-description"
+    >
+      <div class="overflow-hidden rounded-3xl">
+        <div class="bg-gradient-to-r from-ink-900 via-brand-700 to-brand-500 px-6 py-6 text-white sm:px-8">
+          <p class="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent-400">Detail Proyek</p>
+          <h2 id="project-modal-title" class="pr-2 font-heading text-2xl font-bold sm:text-3xl"></h2>
+        </div>
+        <div class="p-6 sm:p-8">
+          <p id="project-modal-description" class="leading-7 text-gray-600"></p>
+          <div class="mt-6">
+            <h3 class="mb-3 font-heading font-semibold text-ink-900">Teknologi yang digunakan</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-full border border-brand-500/20 bg-brand-50 px-4 py-2 text-sm font-medium text-brand-700">HTML</span>
+              <span class="rounded-full border border-brand-500/20 bg-brand-50 px-4 py-2 text-sm font-medium text-brand-700">CSS</span>
+              <span class="rounded-full border border-brand-500/20 bg-brand-50 px-4 py-2 text-sm font-medium text-brand-700">JavaScript</span>
+            </div>
+          </div>
+          <div class="mt-8 flex justify-end">
+            <button
+              id="project-modal-close"
+              type="button"
+              class="rounded-lg bg-brand-500 px-5 py-2.5 font-semibold text-white transition hover:bg-brand-700 active:scale-95 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Bagian kontak dan footer -->
+    <footer id="kontak" class="bg-gradient-to-br from-ink-900 via-brand-700 to-ink-800 px-4 py-16 text-gray-300 sm:px-6">
+      <div class="container mx-auto max-w-6xl">
+        <div class="grid grid-cols-1 items-end gap-8 border-b border-white/15 pb-10 md:grid-cols-2 md:gap-12">
+          <div>
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-accent-400">GET IN TOUCH</p>
+            <h2 class="max-w-xl font-heading text-3xl font-bold leading-tight text-white sm:text-4xl">
+              Let's talk.
+            </h2>
+            <p class="mt-3 max-w-md leading-7 text-white/75">
+              Open to collaborations, new ideas, and opportunities.
+            </p>
+          </div>
+          <div class="md:justify-self-end">
+            <p class="mb-2 text-sm text-white/60">Email me at</p>
+            <a
+              href="mailto:nazkiasyifa@gmail.com"
+              class="group inline-flex max-w-full items-center gap-3 rounded-xl bg-accent-400 px-5 py-4 font-semibold text-ink-900 transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-brand-700"
+            >
+              <span class="break-all">nazkiasyifa@gmail.com</span>
+              <span aria-hidden="true" class="text-xl transition-transform group-hover:translate-x-1">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 gap-10 py-10 sm:grid-cols-2 md:grid-cols-3 md:gap-12">
+          <div>
+            <h3 class="mb-4 font-heading text-sm font-semibold text-white">Information</h3>
+            <address class="space-y-2 text-sm leading-6 not-italic text-white/70">
+              <p><a class="inline-flex transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400" href="tel:+6283127280859">+62 831-2728-0859</a></p>
+              <p>Yogyakarta, Indonesia</p>
+            </address>
+          </div>
+          <div>
+            <h3 class="mb-4 font-heading text-sm font-semibold text-white">Explore</h3>
+            <nav aria-label="Navigasi footer" class="flex flex-col items-start gap-2 text-sm leading-6 text-white/70">
+              <a class="transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400" href="#home">Home</a>
+              <a class="transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400" href="#tentang">About</a>
+              <a class="transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400" href="#proyek">Projects</a>
+            </nav>
+          </div>
+          <div>
+            <h3 class="mb-4 font-heading text-sm font-semibold text-white">Find me on</h3>
+            <div class="flex max-w-xs flex-col text-sm font-medium text-white/70">
+              <a href="https://www.instagram.com/zkiyasr?cnvx=MTJrbDk5dWh2aTg4Mw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between border-b border-white/10 py-2 transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400">
+                Instagram <span aria-hidden="true" class="text-white/40">↗</span>
+              </a>
+              <a href="https://github.com/2500016069-nazkiyaarbika" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between border-b border-white/10 py-2 transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400">
+                GitHub <span aria-hidden="true" class="text-white/40">↗</span>
+              </a>
+              <a href="https://x.com/aliooyyar?s=11" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between border-b border-white/10 py-2 transition duration-200 hover:translate-x-1 hover:text-accent-400 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-accent-400">
+                X <span aria-hidden="true" class="text-white/40">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-white/15 pt-5 text-xs text-white/55 sm:flex sm:items-center sm:justify-between">
+          <p>&copy; 2026 Nazkiya Arbika Syifa Rajabi</p>
+          <a class="mt-3 inline-block transition hover:text-white focus:outline-none focus:ring-2 focus:ring-accent-400 sm:mt-0" href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const menuNavigasi = document.getElementById("menu-navigasi");
+
+      menuToggle.addEventListener("click", () => {
+        menuNavigasi.classList.toggle("hidden");
+        const menuTerbuka = !menuNavigasi.classList.contains("hidden");
+        menuToggle.setAttribute("aria-expanded", String(menuTerbuka));
+        menuToggle.setAttribute(
+          "aria-label",
+          menuTerbuka ? "Tutup menu navigasi" : "Buka menu navigasi"
+        );
+      });
+
+      menuNavigasi.addEventListener("click", (event) => {
+        if (event.target instanceof HTMLAnchorElement) {
+          menuNavigasi.classList.add("hidden");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Buka menu navigasi");
+        }
+      });
+
+      const projectModal = document.getElementById("project-modal");
+      const projectModalTitle = document.getElementById("project-modal-title");
+      const projectModalDescription = document.getElementById("project-modal-description");
+      const projectModalClose = document.getElementById("project-modal-close");
+
+      document.querySelectorAll("[data-project-detail]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const projectCard = button.closest("article");
+          projectModalTitle.textContent = projectCard.querySelector("h3").textContent;
+          projectModalDescription.textContent = projectCard.querySelector("p").textContent;
+          projectModal.showModal();
+        });
+      });
+
+      projectModalClose.addEventListener("click", () => {
+        projectModal.close();
+      });
+
+      projectModal.addEventListener("click", (event) => {
+        if (event.target === projectModal) {
+          projectModal.close();
+        }
+      });
+    </script>
+  </body>
+</html>
